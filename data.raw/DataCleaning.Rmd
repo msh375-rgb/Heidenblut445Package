@@ -1,0 +1,23 @@
+---
+title: "DataCleaning"
+output: html_document
+---
+
+```{r}
+library(tidyverse)
+
+
+
+weather <- read.csv("../data.raw/Pulliam_Airport_Weather_Station.csv")
+
+Flagstaff_Weather <- weather %>%
+ select(DATE, PRCP, TMAX, SNOW) %>%
+  mutate(DATE = ymd(DATE)) %>%
+filter(between(year(DATE), 2015, 2019)) %>%
+filter(!is.na(PRCP) & !is.na(TMAX) & !is.na(SNOW))
+
+
+
+usethis::use_data(Flagstaff_Weather, overwrite = TRUE)
+```
+

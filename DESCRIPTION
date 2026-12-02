@@ -1,0 +1,23 @@
+Package: Heidenblut445Package
+Type: Package
+Title: Flagstaff Weather Data and Fizz-Buzz Utilities 
+Version: 0.1.0
+Authors@R: c(
+    person(
+      "Matthew", "Heidenblut",
+      email = "msh375@nau.edu",
+      role = c("aut", "cre")
+    )
+  )
+Description: Provides daily weather observations from the Flagstaff Pulliam 
+    Airport weather station from 2015 through 2019, along with utility 
+    functions including a Fizz-Buzz sequence generator.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+Depends: 
+    R (>= 3.5)
+Config/roxygen2/version: 8.1.1
+Suggests: 
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3

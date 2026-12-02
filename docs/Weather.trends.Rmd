@@ -1,0 +1,19 @@
+---
+title: "Weather.trends"
+output: html_document
+---
+
+```{r}
+library(tidyverse)
+library(Heidenblut445Package)
+```
+
+```{r}
+Flagstaff_Weather %>%
+  ggplot(aes(x = DATE, y = PRCP)) +
+  geom_point() +
+  labs(title = "Daily Precipitation in Flagstaff, AZ (1950-2019)",
+       x = "Date",
+       y = "Precipitation (inches)")
+```
+
